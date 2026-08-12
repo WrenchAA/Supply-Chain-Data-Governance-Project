@@ -32,7 +32,7 @@ The main sources of products for retail stores come from the main warehouse and 
 
 ## 3. Business Process
 
-![Business Process](images/Business Process-1786502085895-2.png)
+![Business_Process](./images/Business_Process.png)
 
 The original transaction data was maintained independently by different departments in Excel files. Descriptive fields such as `product_name` and `supplier_name` were therefore present directly in the original transaction records.
 
@@ -94,7 +94,7 @@ The framework performs the following checks:
 - **Foreign key integrity checks:** validates relationships between fact and dimension tables.
 - **Exception reporting:** generates summary and detailed reports for records requiring further review.
 
-![image-20260810221715647](images/image-20260810221715647.png)
+![dq](./images/dq.png)
 
 ### (5) Data Issue Handling
 
@@ -107,7 +107,7 @@ The framework performs the following checks:
 
 - Star Schema
 
-![image-20260812100808023](images/image-20260812100808023.png)
+![Star_Schema](./images/Star_Schema.png)
 
 The original transaction records were maintained independently by different departments in Excel files. As a result, descriptive fields such as product names and supplier names were present directly in the transaction-level data.
 
@@ -177,7 +177,7 @@ SELECT
     FROM retail_monthly_data;
 ```
 
-![image-20260724142123777](images/image-20260724142123777.png)
+![analysis1](./images/analysis1.png)
 
 - **Monthly Sales Trend - B2B**
 
@@ -198,7 +198,7 @@ SELECT
     FROM b2b_monthly_data;
 ```
 
-![image-20260724142553809](images/image-20260724142553809.png)
+![analysis2](./images/analysis2.png)
 
 ### (2) Sales Share - To B / To C
 
@@ -231,7 +231,7 @@ CROSS JOIN total_by_amount b
 ORDER BY a.sales_type
 ```
 
-![image-20260724152113186](images/image-20260724152113186.png)
+![analysis3](./images/analysis3.png)
 
 ### (3) Buyer Purchase Amount Ranking
 
@@ -248,7 +248,7 @@ GROUP BY supplier_id, supplier_name
 ORDER BY total_amount DESC;
 ```
 
-![image-20260724145933510](images/image-20260724145933510.png)
+![analysis4](./images/analysis4.png)
 
 ### (4) Monthly Average Order Value by Store
 
@@ -277,7 +277,7 @@ GROUP BY store_id, location_name, sale_month
 ORDER BY store_id, sale_month;
 ```
 
-![image-20260724154311844](images/image-20260724154311844.png)
+![analysis5](./images/analysis5.png)
 
 ### (5) Top 10 products with the biggest purchase price changes
 
@@ -312,7 +312,7 @@ ORDER BY coefficient_of_variation DESC
 LIMIT 10;
 ```
 
-![image-20260807172727841](images/image-20260807172727841.png)
+![analysis6](./images/analysis6.png)
 
 
 
@@ -320,15 +320,15 @@ LIMIT 10;
 
 #### Page 1.Overview
 
-![Dashboard Page1](../Supply Chain Data Governance Project/images/Dashboard Page1-1786502210968-12.png)
+![page1](./images/page1.png)
 
 #### Page 2.Procurement
 
-![Dashboard Page2](../Supply Chain Data Governance Project/images/Dashboard Page2-1786502242670-15.png)
+![page2](./images/page2.png)
 
 #### Page 3.Sales & Product
 
-![Dashboard Page3](../Supply Chain Data Governance Project/images/Dashboard Page3-1786502264030-18.png)
+![page3](./images/page3.png)
 
 
 
