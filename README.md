@@ -320,15 +320,15 @@ LIMIT 10;
 
 #### Page 1.Overview
 
-![Dashboard Page1](images/Dashboard Page1-1786502210968-12.png)
+![Dashboard Page1](../Supply Chain Data Governance Project/images/Dashboard Page1-1786502210968-12.png)
 
 #### Page 2.Procurement
 
-![Dashboard Page2](images/Dashboard Page2-1786502242670-15.png)
+![Dashboard Page2](../Supply Chain Data Governance Project/images/Dashboard Page2-1786502242670-15.png)
 
 #### Page 3.Sales & Product
 
-![Dashboard Page3](images/Dashboard Page3-1786502264030-18.png)
+![Dashboard Page3](../Supply Chain Data Governance Project/images/Dashboard Page3-1786502264030-18.png)
 
 
 
